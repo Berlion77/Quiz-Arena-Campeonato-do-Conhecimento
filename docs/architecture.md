@@ -29,4 +29,6 @@ opponent_answer(...) -> {"correct": True, "time": 6.8}
 | `ai` | `classify_performance(history)` | `"beginner"`, `"intermediate"` ou `"advanced"` |
 | `ai` | `get_weak_areas(history)` | Lista de areas fracas |
 | `ai` | `adapt_difficulty(player_level, weak_areas)` | Lista de 3 adversarios |
+| `ai` | `adapt_during_match(opponents, history)` | Os mesmos adversarios com o nivel ajustado (chamar apos cada pergunta) |
+| `ai` | `area_stats(history)` | Acertos por area (para mostrar na interface) |
 | `ui` | `run_match()` | Conduz uma partida |
